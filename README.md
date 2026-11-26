@@ -23,6 +23,8 @@ is one named BYOK provider with NVIDIA Nemotron model suggestions. Refresh the
 configured provider's catalog and verify a real supervision run before treating
 a suggested model as available to an account.
 
+[Watch the recorded demo and explore the evaluation evidence](https://pex-demo.netlify.app/).
+
 ## See it catch a live agent
 
 ```bash
